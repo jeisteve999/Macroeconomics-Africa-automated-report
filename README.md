@@ -9,6 +9,16 @@ The solution combines data from multiple international organizations, automates 
 
 The project was developed for OpenGov Africa to provide decision-makers, researchers, and volunteers with a centralized platform for monitoring macroeconomic, institutional, and development indicators across African countries.
 
+
+## 🌍 Live Interactive Dashboard
+
+The complete interactive dashboard is available online in **Google Sheets**.
+
+The file is shared in **read-only mode**, allowing users to explore the dashboards and interact with filters without modifying the original project.
+
+🔗 **[View the Interactive Dashboard](https://docs.google.com/spreadsheets/d/1-JOEHriu0YnJchoB4XWLI0oWUMsHz8tdy1ECyyv8ezg/edit?usp=sharing)**
+
+
 # Project Objectives
 
 - The project aims to:
