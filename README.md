@@ -120,6 +120,9 @@ Category
 while keeping calculations centralized and scalable.
 
 # Template Dashboard
+
+![Template Dashboard](https://raw.githubusercontent.com/jeisteve999/AFRICA-ECONOMIC-PROFILE-----AUTOMATED-REPORT/main/template.png)
+
 Purpose
 
 The Template Dashboard serves as the executive summary of each country.
@@ -207,6 +210,11 @@ Displays the six Worldwide Governance Indicators.
 
 
 # Dashboard 1 – Economic Performance
+
+
+![Dashboard 1 - Economic Analysis](https://raw.githubusercontent.com/jeisteve999/AFRICA-ECONOMIC-PROFILE-----AUTOMATED-REPORT/main/dashboard%201.png)
+
+
 -Purpose
 
 Dashboard 1 provides a detailed analysis of the country's macroeconomic performance over time.
@@ -257,6 +265,10 @@ Internet Access
 to relate economic performance with social development.
 
 # Dashboard 2 – Governance & Benchmarking
+
+![Dashboard 2 - Governance Analysis](https://raw.githubusercontent.com/jeisteve999/AFRICA-ECONOMIC-PROFILE-----AUTOMATED-REPORT/main/Dashboard%202.png)
+
+
 Purpose
 
 Dashboard 2 focuses on institutional quality and regional benchmarking.
